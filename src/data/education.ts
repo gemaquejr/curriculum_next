@@ -12,6 +12,40 @@ export const education: EducationContent = {
 
     items: [
         {
+            id: "anhanguera-postgraduate-fullstack",
+            title: "Desenvolvimento Web Full Stack",
+            institution: "Universidade Pitágoras Unopar Anhanguera",
+            category: "postgraduate",
+            status: "in_progress",
+            icon: "graduation",
+
+            period: {
+                start: "2026-12",
+                expectedEnd: "2027-09",
+            },
+
+            location: "São Paulo, SP — Brasil",
+
+            workloadHours: 360,
+
+            description:
+                "Pós-graduação Lato Sensu na modalidade 100% online, voltada ao aprofundamento dos conhecimentos em desenvolvimento web Full Stack, arquitetura de aplicações, integração de sistemas, experiência do usuário, computação em nuvem e práticas DevOps.",
+
+            skills: [
+                "Padrões Web",
+                "Frameworks Frontend",
+                "Java Web",
+                "PHP",
+                "Frameworks Backend",
+                "APIs REST",
+                "Web Services",
+                "UX Design",
+                "Big Data",
+                "Cloud Computing",
+                "DevOps",
+            ],
+        },
+        {
             id: "trybe-fullstack",
             title: "Desenvolvimento Web Full Stack",
             institution: "Trybe",

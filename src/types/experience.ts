@@ -7,7 +7,8 @@ export type ExperienceIcon =
     | "code"
     | "users"
     | "chart"
-    | "microscope";
+    | "microscope"
+    | "shield";
 
 export interface ExperiencePeriod {
     start: string;
@@ -21,6 +22,7 @@ export interface Experience {
     location: string;
     category: ExperienceCategory;
     icon: ExperienceIcon;
+    featured?: boolean;
     period: ExperiencePeriod;
     description: string;
     responsibilities: readonly string[];

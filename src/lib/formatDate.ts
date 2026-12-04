@@ -54,6 +54,7 @@ export function formatAcademicDate(
 export function formatEducationPeriod(
     start?: string,
     end?: string,
+    expectedEnd?: string,
 ): string | null {
     if (start && end) {
         return `${formatAcademicDate(start)} — ${formatAcademicDate(end)}`;
@@ -61,6 +62,14 @@ export function formatEducationPeriod(
 
     if (end) {
         return `Conclusão em ${formatAcademicDate(end)}`;
+    }
+
+    if (start && expectedEnd) {
+        return `${formatAcademicDate(start)} — Previsão: ${formatAcademicDate(expectedEnd)}`;
+    }
+
+    if (expectedEnd) {
+        return `Previsão de conclusão: ${formatAcademicDate(expectedEnd)}`;
     }
 
     if (start) {

@@ -2,6 +2,7 @@ import {
     ChartColumn,
     CodeXml,
     Microscope,
+    ShieldCheck,
     Users,
     type LucideIcon,
 } from "lucide-react";
@@ -28,13 +29,23 @@ const experienceIcons: Record<
     users: Users,
     chart: ChartColumn,
     microscope: Microscope,
+    shield: ShieldCheck,
 };
 
 const orderedExperiences = [...experiences].sort(
-    (first, second) =>
-        second.period.start.localeCompare(
+    (first, second) => {
+        const featuredDifference =
+            Number(second.featured ?? false) -
+            Number(first.featured ?? false);
+
+        if (featuredDifference !== 0) {
+            return featuredDifference;
+        }
+
+        return second.period.start.localeCompare(
             first.period.start,
-        ),
+        );
+    },
 );
 
 export function Experience() {
@@ -56,7 +67,7 @@ export function Experience() {
 
                     <ol
                         className={styles.timeline}
-                        aria-label="Trajetória profissional em ordem cronológica decrescente"
+                        aria-label="Trajetória profissional com destaques e demais experiências em ordem cronológica decrescente"
                         role="list"
                     >
                         {orderedExperiences.map(

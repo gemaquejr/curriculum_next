@@ -46,6 +46,7 @@ const categoryLabels: Record<
     EducationCategory,
     string
 > = {
+    postgraduate: "Pós-graduação",
     degree: "Graduação",
     professional: "Formação profissional",
     course: "Curso complementar",
@@ -93,6 +94,7 @@ export function EducationCard({
     const periodLabel = formatEducationPeriod(
         period?.start,
         period?.end,
+        period?.expectedEnd,
     );
 
     return (
@@ -202,7 +204,9 @@ export function EducationCard({
                 {skills.length > 0 && (
                     <div className={styles.skills}>
                         <h4 className={styles.sectionTitle}>
-                            Competências desenvolvidas
+                            {status === "in_progress"
+                                ? "Competências em desenvolvimento"
+                                : "Competências desenvolvidas"}
                         </h4>
 
                         <ul

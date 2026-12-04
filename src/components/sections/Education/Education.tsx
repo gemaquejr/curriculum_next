@@ -20,7 +20,11 @@ const educationGroups: readonly EducationGroup[] = [
     {
         id: "academic",
         title: "Formação acadêmica e profissional",
-        categories: ["degree", "professional"],
+        categories: [
+            "postgraduate",
+            "degree",
+            "professional",
+        ],
     },
     {
         id: "certifications",

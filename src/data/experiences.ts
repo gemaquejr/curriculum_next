@@ -14,6 +14,8 @@ export const experiences: readonly Experience[] = [
 
         icon: "code",
 
+        featured: true,
+
         period: {
             start: "2021-08",
             end: null,
@@ -44,6 +46,46 @@ export const experiences: readonly Experience[] = [
             "Docker",
             "Jest",
             "Git",
+        ],
+    },
+
+    {
+        id: "hagana-security",
+
+        title: "Segurança Patrimonial",
+
+        organization: "Grupo Haganá",
+
+        location: "São Paulo, SP — Brasil",
+
+        category: "professional",
+
+        icon: "shield",
+
+        period: {
+            start: "2026-03",
+            end: null,
+        },
+
+        description:
+            "Atuação na área de segurança patrimonial, com foco na prevenção de riscos, proteção de pessoas e patrimônio, cumprimento de procedimentos operacionais e manutenção de ambientes seguros.",
+
+        responsibilities: [
+            "Monitoramento e prevenção de ocorrências.",
+            "Identificação de situações de risco.",
+            "Cumprimento de normas e procedimentos de segurança.",
+            "Registro e comunicação de ocorrências.",
+            "Atuação colaborativa com equipes operacionais.",
+        ],
+
+        skills: [
+            "Responsabilidade",
+            "Atenção aos detalhes",
+            "Comunicação",
+            "Trabalho em equipe",
+            "Prevenção de riscos",
+            "Disciplina operacional",
+            "Tomada de decisão",
         ],
     },
 

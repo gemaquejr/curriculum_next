@@ -1,4 +1,5 @@
 export type EducationCategory =
+    | "postgraduate"
     | "degree"
     | "professional"
     | "course"
@@ -18,6 +19,7 @@ export type EducationIcon =
 export interface EducationPeriod {
     start?: string;
     end?: string;
+    expectedEnd?: string;
 }
 
 export interface EducationCredential {
